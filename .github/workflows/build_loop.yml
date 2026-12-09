@@ -1,7 +1,7 @@
 name: 4. Build Loop
 run-name: Build Loop (${{ github.ref_name }})
 on:
-workflow_dispatch:  
+  workflow_dispatch:  
 env:
   GH_PAT: ${{ secrets.GH_PAT }}
   UPSTREAM_REPO: LoopKit/LoopWorkspace
